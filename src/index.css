@@ -9,8 +9,119 @@ ul {
   list-style: none;
 }
 
-img {
-  width: 100%;
-}
 
 /* Add your CSS below */
+img {
+  max-width: 25%;
+  height: auto;
+  border-style: solid;
+  border-color: #2b3b1c;
+  border-width: 3px;
+  border-radius: 10px;
+}
+
+body {
+  background-color: #d1ae8d;
+  color: #525032;
+
+  font-family: Trebuchet, sans-serif;
+  line-height: 1.5;
+  text-align: center;
+  max-width: 100%;
+  margin: auto;
+  margin-bottom: 10px;
+  padding: 5%;
+
+}
+
+h1 {
+  color: #311e0f;
+  font-size: 4rem;
+  background-color: #f4e4c9;
+  border-width: 3px;
+  border-style: solid;
+  border-color: #311e0f;
+  border-radius: 10px;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #311e0f;
+  font-weight: bold;
+  border-bottom-style: solid;
+  border-bottom-color: #311e0f;
+  padding-bottom: 10px;
+}
+
+main>p {
+  border-left-style: solid;
+  border-left-color: #2b3b1c;
+  border-left-width: 2px;
+}
+
+nav>a {
+  text-decoration: none;
+  color: #2b3b1c;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+section {
+  background-color: #f4e4c9;
+  border: 3px solid #311e0f;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.instructions-list {
+  color: #2b3b1c;
+  padding: 5px;
+}
+
+.ingredients-list {
+  background-color: #cbc99d;
+  border: 1px solid #cbc99d;
+  border-radius: 3px;
+  color: #2b3b1c;
+  margin: 3px;
+}
+
+ul {
+  background-color: #f4e4c9;
+  text-align: left;
+  list-style: none;
+}
+
+ol {
+  background-color: #f4e4c9;
+  text-align: left;
+  border-radius: 3px;
+  padding-left: 50px;
+}
+
+footer {
+  border-top: 2px solid #2b3b1c;
+  margin-top: 1rem;
+}
+
+footer>p>a:link {
+  text-decoration: none;
+  color: #2b3b1c;
+  font-weight: bold;
+}
+
+footer>p>a:hover {
+  color: #f4e4c9;
+  background-color: #311e0f;
+}
+
+nav>a:hover {
+  color: #f4e4c9;
+  background-color: #311e0f;
+}
+
+#caption {
+  font-style: italic;
+  padding: 3px;
+}
